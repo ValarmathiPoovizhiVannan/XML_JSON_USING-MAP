@@ -1,0 +1,40 @@
+{
+  "UserCRN" : "280006271",
+  "corpCRN" : "26341078",
+  "productsConfigs" : {
+    "PYMT" : {
+      "PLT" : {
+        "OAT" : {
+          "configs" : {
+            "definedLimits" : {
+              "authoriser" : {
+                "amountConfiguration" : {
+                  "userDailyLimit" : 10000,
+                  "userPerTxnLimit" : 10000,
+                  "velocityConfiguration" : {
+                    "userDailyCount" : 10
+                  }
+                }
+              }
+            }
+          }
+        },
+        "TPAT" : {
+          "configs" : {
+            "definedLimits" : {
+              "authoriser" : {
+                "amountConfiguration" : {
+                  "userDailyLimit" : 10000,
+                  "userPerTxnLimit" : 10000,
+                  "velocityConfiguration" : {
+                    "userDailyCount" : 10
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

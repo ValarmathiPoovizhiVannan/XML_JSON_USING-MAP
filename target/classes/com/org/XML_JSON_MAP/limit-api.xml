@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<user_service>
+	<userCRN>280006271</userCRN>
+	<corpCRN>26341078</corpCRN>
+	<statusCode>success</statusCode>
+	<message>Limit fetched successfully</message>
+	<limits>
+		<limit>
+			<type>TPAT</type>
+			<amountConfiguration>
+				<userDailyLimit>10000</userDailyLimit>
+				<userPerTxnLimit>10000</userPerTxnLimit>
+			</amountConfiguration>
+			<velocityConfiguration>
+				<userDailyCount>10</userDailyCount>
+			</velocityConfiguration>
+		</limit>
+		<limit>
+			<type>OAT</type>
+			<amountConfiguration>
+				<userDailyLimit>10000</userDailyLimit>
+				<userPerTxnLimit>10000</userPerTxnLimit>
+			</amountConfiguration>
+			<velocityConfiguration>
+				<userDailyCount>10</userDailyCount>
+			</velocityConfiguration>
+		</limit>
+	</limits>
+</user_service>
